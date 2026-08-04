@@ -1,0 +1,28 @@
+# ========== 智能企业知识问答助手 - 依赖包清单 ==========
+# 核心框架
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-openai>=0.2.0
+langchain-huggingface>=0.1.0
+
+# 文本分割
+langchain-text-splitters>=0.3.0
+
+# 向量数据库
+chromadb>=0.5.0
+
+# 文档加载
+pypdf>=4.0.0
+
+# 本地嵌入模型
+sentence-transformers>=2.2.0
+torch>=2.0.0
+langchain-huggingface>=0.1.0
+modelscope>=1.15.0
+
+# Web界面
+streamlit>=1.30.0
+
+# 工具与辅助
+python-dotenv>=1.0.0
